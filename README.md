@@ -1,7 +1,6 @@
-## Hi, I'm Maisarah! 👋
-
 <!--
 **mais4rah/mais4rah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Maisarah! 👋
 
 Junior Software Developer | Computer Science Graduate
 
