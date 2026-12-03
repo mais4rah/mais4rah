@@ -23,5 +23,5 @@ I'm passionate about building functional, user-friendly applications and continu
 - Gold Award & Best Project Award – Final Year Project Showcase UniSZA 2025
 
 📫 Connect with Me
-LinkedIn: https://www.linkedin.com/in/wfmaisarah
-Email: wanmaisarah45@gmail.com
+- LinkedIn: https://www.linkedin.com/in/wfmaisarah
+- Email: wanmaisarah45@gmail.com
