@@ -1,5 +1,3 @@
-<!--
-**mais4rah/mais4rah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 ## Hi, I'm Maisarah! 👋
 
 Junior Software Developer | Computer Science Graduate
@@ -27,4 +25,3 @@ I'm passionate about building functional, user-friendly applications and continu
 📫 Connect with Me
 LinkedIn: https://www.linkedin.com/in/wfmaisarah
 Email: wanmaisarah45@gmail.com
--->
